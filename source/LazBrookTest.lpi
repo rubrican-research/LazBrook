@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CONFIG>
   <ProjectOptions>
-    <Version Value="12"/>
+    <Version Value="13"/>
     <PathDelim Value="\"/>
     <General>
       <SessionStorage Value="InProjectDir"/>
@@ -32,9 +32,6 @@
       </Item>
       <Item>
         <PackageName Value="BrookTardigrade"/>
-      </Item>
-      <Item>
-        <PackageName Value="fp_sugar"/>
       </Item>
       <Item>
         <PackageName Value="Lazbrookpkg"/>

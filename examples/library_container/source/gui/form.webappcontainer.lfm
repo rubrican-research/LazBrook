@@ -7,9 +7,9 @@ object Form1: TForm1
   ClientHeight = 745
   ClientWidth = 990
   Constraints.MinWidth = 990
-  OnCreate = FormCreate
   Position = poScreenCenter
-  LCLVersion = '3.8.0.0'
+  LCLVersion = '5.0.1.0'
+  OnCreate = FormCreate
   object Panel1: TPanel
     Left = 292
     Height = 745

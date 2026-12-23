@@ -2,517 +2,559 @@
 <CONFIG>
   <ProjectSession>
     <PathDelim Value="\"/>
-    <Version Value="12"/>
+    <Version Value="13"/>
     <BuildModes Active="Debug"/>
     <Units>
       <Unit>
         <Filename Value="LazBrookTest.lpr"/>
-        <IsPartOfProject Value="True"/>
-        <IsVisibleTab Value="True"/>
-        <EditorIndex Value="2"/>
-        <CursorPos X="83" Y="17"/>
-        <UsageCount Value="200"/>
         <Loaded Value="True"/>
+        <UsageCount Value="200"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="24" Y="17"/>
       </Unit>
       <Unit>
         <Filename Value="tests\gui\testfilesrv.pas"/>
-        <IsPartOfProject Value="True"/>
-        <UnitName Value="testFileSrv"/>
-        <EditorIndex Value="15"/>
-        <TopLine Value="33"/>
-        <CursorPos X="5" Y="15"/>
-        <UsageCount Value="200"/>
         <Loaded Value="True"/>
+        <UsageCount Value="200"/>
+        <EditorIndex Value="14"/>
+        <CursorPos X="5" Y="15"/>
       </Unit>
       <Unit>
         <Filename Value="tests\utils\lazbrook.httpclient.pas"/>
-        <IsPartOfProject Value="True"/>
-        <EditorIndex Value="11"/>
-        <CursorPos X="92" Y="24"/>
-        <UsageCount Value="200"/>
         <Loaded Value="True"/>
+        <UsageCount Value="200"/>
+        <EditorIndex Value="11"/>
+        <CursorPos X="29" Y="23"/>
       </Unit>
       <Unit>
         <Filename Value="tests\testgender.pas"/>
-        <IsPartOfProject Value="True"/>
-        <UnitName Value="testGender"/>
-        <EditorIndex Value="12"/>
-        <TopLine Value="109"/>
-        <CursorPos X="19" Y="154"/>
-        <UsageCount Value="202"/>
         <Loaded Value="True"/>
+        <UsageCount Value="202"/>
+        <EditorIndex Value="12"/>
+        <CursorPos X="57" Y="19"/>
       </Unit>
       <Unit>
         <Filename Value="tests\testcontactinfo.pas"/>
-        <IsPartOfProject Value="True"/>
-        <UnitName Value="testContactInfo"/>
-        <EditorIndex Value="17"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="228"/>
+        <EditorIndex Value="18"/>
         <TopLine Value="193"/>
         <CursorPos X="34" Y="264"/>
-        <UsageCount Value="228"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="server\server.web.pas"/>
         <ComponentName Value="Webserver"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="DataModule"/>
-        <EditorIndex Value="16"/>
-        <TopLine Value="214"/>
-        <CursorPos X="5" Y="219"/>
-        <UsageCount Value="63"/>
         <Loaded Value="True"/>
+        <UsageCount Value="63"/>
+        <EditorIndex Value="15"/>
+        <CursorPos X="70" Y="11"/>
       </Unit>
       <Unit>
         <Filename Value="server\server.assets.pas"/>
+        <UsageCount Value="30"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="34"/>
         <CursorPos X="77" Y="65"/>
-        <UsageCount Value="30"/>
       </Unit>
       <Unit>
         <Filename Value="routes\route.filesrv.pas"/>
-        <EditorIndex Value="18"/>
-        <TopLine Value="181"/>
-        <CursorPos X="43" Y="235"/>
-        <UsageCount Value="71"/>
         <Loaded Value="True"/>
+        <UsageCount Value="71"/>
+        <EditorIndex Value="19"/>
+        <TopLine Value="153"/>
+        <CursorPos X="89" Y="173"/>
       </Unit>
       <Unit>
         <Filename Value="server\server.defines.pas"/>
-        <EditorIndex Value="19"/>
-        <TopLine Value="19"/>
-        <UsageCount Value="40"/>
         <Loaded Value="True"/>
+        <UsageCount Value="40"/>
+        <EditorIndex Value="21"/>
+        <TopLine Value="19"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.utils.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="101"/>
         <EditorIndex Value="8"/>
         <TopLine Value="547"/>
         <CursorPos X="26" Y="557"/>
-        <UsageCount Value="101"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="routes\route.base.pas"/>
-        <EditorIndex Value="20"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="39"/>
+        <EditorIndex Value="22"/>
         <TopLine Value="7"/>
         <CursorPos X="5" Y="33"/>
-        <UsageCount Value="39"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\brookframework\Source\BrookMediaTypes.pas"/>
+        <UsageCount Value="26"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="670"/>
         <CursorPos X="24" Y="678"/>
-        <UsageCount Value="26"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-fpcunit\src\testutils.pp"/>
+        <UsageCount Value="26"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="16"/>
         <CursorPos X="17" Y="36"/>
-        <UsageCount Value="26"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\winunits-base\src\httpapi.pp"/>
         <UnitName Value="HttpApi"/>
+        <UsageCount Value="26"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="617"/>
         <CursorPos X="21" Y="638"/>
-        <UsageCount Value="26"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-web\src\base\fpweb.pp"/>
         <UnitName Value="fpWeb"/>
+        <UsageCount Value="18"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="117"/>
         <CursorPos X="30" Y="170"/>
-        <UsageCount Value="18"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-web\src\base\fphttp.pp"/>
+        <UsageCount Value="18"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="101"/>
         <CursorPos X="14" Y="119"/>
-        <UsageCount Value="18"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-web\src\base\httpdefs.pp"/>
         <UnitName Value="HTTPDefs"/>
+        <UsageCount Value="18"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="55"/>
         <CursorPos X="120" Y="68"/>
-        <UsageCount Value="18"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-web\src\base\fphttpclient.pp"/>
+        <UsageCount Value="18"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="145"/>
         <CursorPos X="62" Y="375"/>
-        <UsageCount Value="18"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\brookframework\Source\BrookUtility.pas"/>
+        <UsageCount Value="18"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="223"/>
         <CursorPos X="15" Y="242"/>
-        <UsageCount Value="18"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-web\src\base\fpmimetypes.pp"/>
+        <UsageCount Value="18"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="178"/>
-        <UsageCount Value="18"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-web\src\base\httpprotocol.pp"/>
+        <UsageCount Value="18"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="13"/>
-        <UsageCount Value="18"/>
       </Unit>
       <Unit>
         <Filename Value="users\server.users.pas"/>
-        <CursorPos X="105" Y="29"/>
+        <Loaded Value="True"/>
         <UsageCount Value="104"/>
+        <TopLine Value="345"/>
+        <CursorPos X="43" Y="364"/>
         <Bookmarks Count="2">
           <Item0 X="3" Y="191" ID="1"/>
           <Item1 X="16" Y="788" ID="2"/>
         </Bookmarks>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.contactinfo.pas"/>
         <UnitName Value="sugar.contactInfo"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="128"/>
         <EditorIndex Value="10"/>
         <TopLine Value="184"/>
         <CursorPos X="5" Y="206"/>
-        <UsageCount Value="128"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\rtl\objpas\fgl.pp"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="119"/>
         <EditorIndex Value="5"/>
         <TopLine Value="373"/>
         <CursorPos X="14" Y="381"/>
-        <UsageCount Value="119"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.gender.pas"/>
-        <EditorIndex Value="13"/>
-        <TopLine Value="106"/>
-        <CursorPos X="78" Y="113"/>
         <UsageCount Value="61"/>
-        <Loaded Value="True"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="106"/>
+        <CursorPos X="41" Y="119"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-base\src\gettext.pp"/>
+        <UsageCount Value="4"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="73"/>
-        <UsageCount Value="4"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\lcl\lcltranslator.pas"/>
         <UnitName Value="LCLTranslator"/>
+        <UsageCount Value="4"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="37"/>
         <CursorPos Y="37"/>
-        <UsageCount Value="4"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.languages.pas"/>
-        <EditorIndex Value="14"/>
-        <CursorPos X="96" Y="26"/>
         <UsageCount Value="49"/>
-        <Loaded Value="True"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="96" Y="26"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\rtl\inc\objpas.inc"/>
+        <UsageCount Value="9"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="322"/>
         <CursorPos X="9" Y="325"/>
-        <UsageCount Value="9"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\rtl\inc\objpash.inc"/>
+        <UsageCount Value="80"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="186"/>
         <CursorPos X="8" Y="201"/>
-        <UsageCount Value="80"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\rtl\objpas\classes\classesh.inc"/>
+        <UsageCount Value="63"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="1017"/>
         <CursorPos X="17" Y="1032"/>
-        <UsageCount Value="63"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\lcl\include\application.inc"/>
+        <UsageCount Value="9"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="1068"/>
         <CursorPos Y="1088"/>
-        <UsageCount Value="9"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\lcl\interfaces\win32\win32callback.inc"/>
+        <UsageCount Value="9"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="2520"/>
         <CursorPos Y="2550"/>
-        <UsageCount Value="9"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-fpcunit\src\fpcunit.pp"/>
-        <EditorIndex Value="21"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="59"/>
+        <EditorIndex Value="23"/>
         <TopLine Value="665"/>
         <CursorPos X="3" Y="668"/>
-        <UsageCount Value="59"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.register.pas"/>
-        <EditorIndex Value="-1"/>
         <UsageCount Value="9"/>
+        <EditorIndex Value="-1"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.repositionui.pas"/>
-        <EditorIndex Value="-1"/>
         <UsageCount Value="9"/>
+        <EditorIndex Value="-1"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.sqlitehelper.lfm"/>
-        <EditorIndex Value="-1"/>
         <UsageCount Value="9"/>
-        <DefaultSyntaxHighlighter Value="LFM"/>
+        <EditorIndex Value="-1"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.sqlitehelper.pas"/>
         <ComponentName Value="DBModule"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="DataModule"/>
+        <UsageCount Value="9"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="1372"/>
         <CursorPos Y="1380"/>
-        <UsageCount Value="9"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-json\src\fpjson.pp"/>
+        <UsageCount Value="40"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="703"/>
         <CursorPos X="15" Y="715"/>
-        <UsageCount Value="40"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-base\src\contnrs.pp"/>
         <UnitName Value="Contnrs"/>
+        <UsageCount Value="4"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="1821"/>
         <CursorPos X="3" Y="1823"/>
-        <UsageCount Value="4"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.securesalt.pas"/>
+        <UsageCount Value="75"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="57"/>
         <CursorPos X="136" Y="75"/>
-        <UsageCount Value="75"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\packages\fcl-base\src\base64.pp"/>
+        <UsageCount Value="76"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="18"/>
         <CursorPos X="3" Y="33"/>
-        <UsageCount Value="76"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\rtl\objpas\sysutils\sysuni.inc"/>
+        <UsageCount Value="67"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="109"/>
         <CursorPos X="5" Y="111"/>
-        <UsageCount Value="67"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\rtl\objpas\classes\streams.inc"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="105"/>
         <EditorIndex Value="7"/>
         <TopLine Value="438"/>
         <CursorPos X="11" Y="455"/>
-        <UsageCount Value="105"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.htmlbuilder.pas"/>
+        <UsageCount Value="63"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="10015"/>
         <CursorPos X="95" Y="10039"/>
-        <UsageCount Value="63"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\rtl\objpas\sysutils\filutil.inc"/>
+        <UsageCount Value="5"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="254"/>
         <CursorPos X="3" Y="256"/>
-        <UsageCount Value="5"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\rtl\win\sysutils.pp"/>
         <UnitName Value="SysUtils"/>
+        <UsageCount Value="5"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="316"/>
         <CursorPos X="3" Y="318"/>
-        <UsageCount Value="5"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.jsonlib.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="68"/>
         <EditorIndex Value="6"/>
         <TopLine Value="233"/>
         <CursorPos X="6" Y="244"/>
-        <UsageCount Value="68"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="tests\jsonlib2.pas"/>
+        <UsageCount Value="37"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="219"/>
         <CursorPos X="5" Y="244"/>
-        <UsageCount Value="37"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\laz_conf\3.8\onlinepackagemanager\packages\Rhl\rhlCore.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="46"/>
         <EditorIndex Value="9"/>
         <TopLine Value="258"/>
         <CursorPos X="3" Y="265"/>
-        <UsageCount Value="46"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\rtl\objpas\sysutils\syshelp.inc"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="37"/>
         <EditorIndex Value="4"/>
         <TopLine Value="127"/>
         <CursorPos X="3" Y="130"/>
-        <UsageCount Value="37"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="R:\Apps\Lazarus\3.8\fpc\3.2.2\source\rtl\inc\systemh.inc"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="34"/>
         <EditorIndex Value="3"/>
         <TopLine Value="1322"/>
         <CursorPos X="11" Y="1336"/>
-        <UsageCount Value="34"/>
-        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="server\server.apploop.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="10"/>
         <EditorIndex Value="1"/>
         <CursorPos X="56" Y="15"/>
-        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.httphelper.pas"/>
         <Loaded Value="True"/>
+        <UsageCount Value="10"/>
+        <EditorIndex Value="16"/>
+        <TopLine Value="56"/>
+        <CursorPos X="81" Y="16"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.htmlpage.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="10"/>
+        <EditorIndex Value="17"/>
+        <TopLine Value="158"/>
+        <CursorPos Y="174"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="10"/>
+        <EditorIndex Value="13"/>
+        <TopLine Value="267"/>
+        <CursorPos X="20" Y="285"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.pas"/>
+        <UsageCount Value="10"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="965"/>
+        <CursorPos Y="985"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\utils\sugar.jsonlib.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="10"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="20"/>
+        <CursorPos X="59" Y="16"/>
       </Unit>
     </Units>
-    <JumpHistory HistoryIndex="24">
+    <JumpHistory HistoryIndex="29">
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="364" TopLine="344"/>
+        <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.htmlpage.pas"/>
+        <Caret Line="160" Column="5" TopLine="144"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="346" Column="5" TopLine="333"/>
+        <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.htmlpage.pas"/>
+        <Caret Line="171" Column="5" TopLine="144"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="355" Column="20" TopLine="333"/>
+        <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.htmlpage.pas"/>
+        <Caret Line="160" Column="14" TopLine="144"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="356" Column="23" TopLine="333"/>
+        <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.htmlpage.pas"/>
+        <Caret Line="171" Column="5" TopLine="144"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="357" Column="23" TopLine="333"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="2" Column="52" TopLine="2"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="358" Column="24" TopLine="344"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="250" Column="41" TopLine="235"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="338" Column="46" TopLine="334"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="253" TopLine="235"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="24" Column="34" TopLine="8"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="123" TopLine="105"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="355" TopLine="332"/>
+        <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.htmlpage.pas"/>
+        <Caret Line="162" Column="17" TopLine="139"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="417" Column="45" TopLine="404"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="255" Column="23" TopLine="235"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="420" Column="35" TopLine="404"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="289" Column="9" TopLine="274"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="422" Column="20" TopLine="331"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="254" Column="20" TopLine="237"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="423" Column="24" TopLine="395"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="253" Column="14" TopLine="243"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="424" Column="59" TopLine="409"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="268" Column="37" TopLine="243"/>
       </Position>
       <Position>
-        <Filename Value="users\server.users.pas"/>
-        <Caret Line="860" Column="73" TopLine="840"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="285" Column="17" TopLine="267"/>
       </Position>
       <Position>
-        <Filename Value="users\server.users.pas"/>
-        <Caret Line="864" Column="47" TopLine="849"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="288" Column="21" TopLine="267"/>
       </Position>
       <Position>
-        <Filename Value="users\server.users.pas"/>
-        <Caret Line="119" Column="67" TopLine="105"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\html\sugar.html.page.pas"/>
+        <Caret Line="285" Column="20" TopLine="267"/>
       </Position>
       <Position>
-        <Filename Value="users\server.users.pas"/>
-        <Caret Line="404" TopLine="402"/>
+        <Filename Value="server\server.web.pas"/>
+        <Caret Line="302" Column="9" TopLine="284"/>
       </Position>
       <Position>
-        <Filename Value="users\server.users.pas"/>
+        <Filename Value="server\server.web.pas"/>
+        <Caret Line="167" TopLine="148"/>
       </Position>
       <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="417" Column="24" TopLine="403"/>
-      </Position>
-      <Position>
-        <Filename Value="tests\testcontactinfo.pas"/>
-        <Caret Line="407" Column="24" TopLine="403"/>
+        <Filename Value="server\server.web.pas"/>
+        <Caret Line="11" Column="67"/>
       </Position>
       <Position>
         <Filename Value="routes\route.filesrv.pas"/>
-        <Caret Line="22" Column="3" TopLine="7"/>
+        <Caret Line="173" Column="56" TopLine="155"/>
       </Position>
       <Position>
-        <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.gender.pas"/>
-        <Caret Line="393" Column="21" TopLine="372"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\utils\sugar.jsonlib.pas"/>
+        <Caret Line="561" Column="41" TopLine="533"/>
       </Position>
       <Position>
-        <Filename Value="..\..\..\Libraries\sugar\src\mod\sugar.gender.pas"/>
-        <Caret Line="113" Column="78" TopLine="106"/>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\utils\sugar.jsonlib.pas"/>
+        <Caret Line="7"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\..\Libraries\Sugar2\source\utils\sugar.jsonlib.pas"/>
+        <Caret Line="101" Column="57" TopLine="82"/>
       </Position>
       <Position>
         <Filename Value="routes\route.filesrv.pas"/>
-        <Caret Line="22" Column="3" TopLine="12"/>
+        <Caret Line="261" Column="42" TopLine="250"/>
       </Position>
       <Position>
-        <Filename Value="routes\route.base.pas"/>
-        <Caret Line="33" Column="5" TopLine="7"/>
+        <Filename Value="routes\route.filesrv.pas"/>
+        <Caret Line="267" Column="62" TopLine="250"/>
+      </Position>
+      <Position>
+        <Filename Value="routes\route.filesrv.pas"/>
+        <Caret Line="7"/>
+      </Position>
+      <Position>
+        <Filename Value="routes\route.filesrv.pas"/>
+        <Caret Line="173" Column="89" TopLine="153"/>
+      </Position>
+      <Position>
+        <Filename Value="users\server.users.pas"/>
+        <Caret Line="931" Column="32" TopLine="912"/>
+      </Position>
+      <Position>
+        <Filename Value="users\server.users.pas"/>
+        <Caret Line="364" Column="43" TopLine="345"/>
       </Position>
     </JumpHistory>
     <RunParams>

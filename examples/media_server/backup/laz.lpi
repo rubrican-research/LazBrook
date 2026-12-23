@@ -129,6 +129,9 @@
         <PackageName Value="BrookTardigrade"/>
       </Item>
       <Item>
+        <PackageName Value="fp_sugar"/>
+      </Item>
+      <Item>
         <PackageName Value="Lazbrookpkg"/>
       </Item>
     </RequiredPackages>

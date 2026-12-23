@@ -2,53 +2,259 @@
 <CONFIG>
   <ProjectSession>
     <PathDelim Value="\"/>
-    <Version Value="12"/>
-    <BuildModes Active="Release"/>
+    <Version Value="13"/>
+    <BuildModes Active="Debug"/>
     <Units>
       <Unit>
         <Filename Value="lazBrookLib.lpr"/>
-        <IsPartOfProject Value="True"/>
-        <CursorPos Y="10"/>
-        <UsageCount Value="20"/>
         <Loaded Value="True"/>
+        <UsageCount Value="20"/>
+        <CursorPos X="54" Y="6"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\server\server.stub.pas"/>
-        <EditorIndex Value="2"/>
         <UsageCount Value="10"/>
-        <Loaded Value="True"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="37"/>
+        <CursorPos X="15" Y="41"/>
       </Unit>
       <Unit>
         <Filename Value="..\..\server\server.web.pas"/>
-        <IsVisibleTab Value="True"/>
-        <EditorIndex Value="1"/>
+        <UsageCount Value="10"/>
+        <EditorIndex Value="-1"/>
         <TopLine Value="168"/>
         <CursorPos X="5" Y="174"/>
-        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\source\server\server.web.pas"/>
         <Loaded Value="True"/>
+        <UsageCount Value="10"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="520"/>
+        <CursorPos Y="536"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\source\server\server.stub.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="10"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="6"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\..\Libraries\Sugar2\source\utils\sugar.utils.pas"/>
+        <UsageCount Value="10"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="778"/>
+        <CursorPos X="5" Y="779"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\source\server\server.apploop.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="10"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="6"/>
+        <CursorPos X="72" Y="28"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\..\Libraries\brookframework\Source\BrookHTTPServer.pas"/>
+        <Loaded Value="True"/>
+        <UsageCount Value="10"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="959"/>
+        <CursorPos Y="962"/>
       </Unit>
     </Units>
-    <JumpHistory HistoryIndex="3">
+    <JumpHistory HistoryIndex="28">
       <Position>
         <Filename Value="lazBrookLib.lpr"/>
-        <Caret Line="6" Column="52"/>
+        <Caret Line="6" Column="54"/>
       </Position>
       <Position>
-        <Filename Value="lazBrookLib.lpr"/>
-        <Caret Line="13" Column="29"/>
+        <Filename Value="..\..\source\server\server.stub.pas"/>
+        <Caret Line="18" Column="14"/>
       </Position>
       <Position>
-        <Filename Value="lazBrookLib.lpr"/>
-        <Caret Line="10"/>
+        <Filename Value="..\..\source\server\server.stub.pas"/>
+        <Caret Line="39" Column="5" TopLine="37"/>
       </Position>
       <Position>
-        <Filename Value="..\..\server\server.web.pas"/>
-        <Caret Line="99" Column="12" TopLine="64"/>
+        <Filename Value="..\..\source\server\server.stub.pas"/>
+        <Caret Line="18" Column="10"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.stub.pas"/>
+        <Caret Line="40" Column="5" TopLine="37"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.stub.pas"/>
+        <Caret Line="25" Column="10"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.stub.pas"/>
+        <Caret Line="83" Column="31" TopLine="51"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.stub.pas"/>
+        <Caret Line="49" Column="10" TopLine="30"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.stub.pas"/>
+        <Caret Column="6"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="144" Column="14" TopLine="121"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="263" TopLine="256"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="266" TopLine="256"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="263" TopLine="256"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="264" TopLine="256"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="267" TopLine="256"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="258" Column="32" TopLine="229"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="263" TopLine="232"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="258" TopLine="232"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="114" Column="18" TopLine="96"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="497" TopLine="494"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="263" TopLine="244"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="498" TopLine="479"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="536" TopLine="525"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="527" TopLine="520"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="529" TopLine="520"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="534" TopLine="520"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="535" TopLine="520"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\source\server\server.web.pas"/>
+        <Caret Line="536" TopLine="520"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\..\..\Libraries\brookframework\Source\BrookHTTPServer.pas"/>
+        <Caret Line="263" Column="14" TopLine="244"/>
       </Position>
     </JumpHistory>
     <RunParams>
       <FormatVersion Value="2"/>
-      <Modes ActiveMode=""/>
+      <Modes ActiveMode="default">
+        <Mode Name="default">
+          <local>
+            <HostApplicationFilename Value="R:\Data\Dev\Projects\LazBrook\examples\library\bin\lazBrookLibContainer.exe"/>
+          </local>
+        </Mode>
+      </Modes>
     </RunParams>
+    <HistoryLists>
+      <List Name="LaunchingApplication" Type="File" Count="1">
+        <Item1 Value="C:\Windows\system32\cmd.exe /C ${TargetCmdLine}"/>
+      </List>
+    </HistoryLists>
   </ProjectSession>
+  <Debugging>
+    <BreakPoints>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <Source Value="..\..\source\server\server.web.pas"/>
+        <Line Value="263"/>
+      </Item>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <Source Value="..\..\source\server\server.web.pas"/>
+        <Line Value="258"/>
+      </Item>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <Source Value="..\..\source\server\server.web.pas"/>
+        <Line Value="498"/>
+      </Item>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <Source Value="..\..\source\server\server.web.pas"/>
+        <Line Value="527"/>
+      </Item>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <Source Value="..\..\source\server\server.web.pas"/>
+        <Line Value="536"/>
+      </Item>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <Source Value="..\..\..\..\Libraries\brookframework\Source\BrookHTTPServer.pas"/>
+        <Line Value="976"/>
+      </Item>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <Source Value="..\..\..\..\Libraries\brookframework\Source\BrookHTTPServer.pas"/>
+        <Line Value="971"/>
+      </Item>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <Source Value="..\..\..\..\Libraries\brookframework\Source\BrookHTTPServer.pas"/>
+        <Line Value="968"/>
+      </Item>
+      <Item>
+        <Kind Value="bpkSource"/>
+        <WatchScope Value="wpsLocal"/>
+        <Source Value="..\..\..\..\Libraries\brookframework\Source\BrookHTTPServer.pas"/>
+        <Line Value="962"/>
+      </Item>
+    </BreakPoints>
+  </Debugging>
 </CONFIG>

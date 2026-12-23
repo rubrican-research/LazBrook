@@ -8,7 +8,7 @@ uses
     Classes, SysUtils, httpprotocol, BrookLibraryLoader, BrookMediaTypes,
 	BrookURLEntryPoints, BrookURLRouter, BrookHTTPServer, BrookUtility,
 	BrookHTTPResponse, BrookHTTPRequest, BrookHTTPCookies,
-	route.base, route.filesrv, server.defines, URIParser, sugar.htmlpage;
+	route.base, route.filesrv, server.defines, URIParser, sugar.html.page;
 
 type
     THTTPProtocol = (protocolUndefined, protocolhttp, protocolhttps, protocolfile);
@@ -112,7 +112,7 @@ type
 
     public
         property Running: boolean read getServerRunning write setServerRunning;
-        property protocol: THTTPProtocol read myprotocol write setprotocol;
+        property protocol: THTTPProtocol read myprotocol write setprotocol default protocolhttp;
         property host: string read getHost write setHost;
         property port: uint16 read getPort write setPort;
         property serverUrl: string read getServerUrl;
@@ -241,6 +241,7 @@ end;
 function startServer(const _host: string; _port: word): boolean;
 begin
     Result := False;
+
     if not serverInitialized then
         myWebServer := createServer;
 
@@ -254,7 +255,7 @@ begin
     WebServer.host := _host;
     Webserver.Running := True;
     Result := True;
-    //OpenURL(Webserver.serverUrl);
+    OpenURL(Webserver.serverUrl);
 end;
 
 function serverRunning: boolean;

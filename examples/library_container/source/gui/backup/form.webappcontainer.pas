@@ -144,7 +144,7 @@ var
 begin
     s := webAppIntf.serverAbout();
     Memo1.Lines.Add(s);
-    //StrDispose(s);
+    StrDispose(s);
 end;
 
 procedure TForm1.ServerIDClick(Sender: TObject);
@@ -153,7 +153,7 @@ var
 begin
     s := webAppIntf.serverID();
     Memo1.Lines.Add(s);
-    //StrDispose(s);
+    StrDispose(s);
 end;
 
 procedure TForm1.ServerNameClick(Sender: TObject);
@@ -162,12 +162,12 @@ var
 begin
     s := webAppIntf.serverName();
     Memo1.Lines.Add(s);
-    //StrDispose(s);
+    StrDispose(s);
 end;
 
 procedure TForm1.StartServerClick(Sender: TObject);
 begin
-    if webAppIntf.startServer(pChar(''), 100) then begin
+    if webAppIntf.start('', 100) then begin
         StartServer.Enabled := False;
         StopServer.Enabled  := True;
 	end;

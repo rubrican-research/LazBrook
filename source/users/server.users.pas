@@ -361,7 +361,7 @@ function loadLazBrookUsers(constref _criteria: TLazBrookLoadUserCriteria):
 implementation
 
 uses
-    sugar.utils, sugar.jsonlib, Math, DateUtils;
+    sugar.utils, sugar.crypto, sugar.jsonlib, Math, DateUtils;
 
 function loadLazBrookUsers(constref _criteria: TLazBrookLoadUserCriteria): TLazBrookLoginManager;
 begin

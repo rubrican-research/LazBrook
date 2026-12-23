@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CONFIG>
-  <Package Version="5">
+  <Package Version="6">
     <PathDelim Value="\"/>
     <Name Value="Lazbrookpkg"/>
     <Type Value="RunAndDesignTime"/>
@@ -86,7 +86,7 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
     </Files>
     <RequiredPkgs>
       <Item>
-        <PackageName Value="fp_sugar_nogui"/>
+        <PackageName Value="sugar2"/>
       </Item>
       <Item>
         <PackageName Value="BrookTardigrade"/>

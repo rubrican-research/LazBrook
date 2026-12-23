@@ -169,8 +169,8 @@ function genETag(const _f: RFileCacheTags): string;
 implementation
 
 uses
-    Math, LazFileUtils, FileUtil, md5, fpJSON, DateUtils, sugar.httphelper,
-    sugar.utils, sugar.logger, server.web, httpprotocol, sugar.jsonlib;
+    Math, LazFileUtils, FileUtil, md5, fpJSON, DateUtils, sugar.html,
+    sugar.utils, sugar.logger, server.web, httpprotocol, sugar.jsonlib, sugar.httphelper;
 
 var
     myDownloadFolder: string = '';

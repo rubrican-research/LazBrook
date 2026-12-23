@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CONFIG>
   <ProjectOptions>
-    <Version Value="12"/>
+    <Version Value="13"/>
     <PathDelim Value="\"/>
     <General>
       <SessionStorage Value="InProjectDir"/>
@@ -123,13 +123,13 @@
     </RunParams>
     <RequiredPackages>
       <Item>
+        <PackageName Value="sugar2"/>
+      </Item>
+      <Item>
         <PackageName Value="LCL"/>
       </Item>
       <Item>
         <PackageName Value="BrookTardigrade"/>
-      </Item>
-      <Item>
-        <PackageName Value="fp_sugar"/>
       </Item>
       <Item>
         <PackageName Value="Lazbrookpkg"/>
@@ -144,6 +144,7 @@
         <Filename Value="source\unit1.pas"/>
         <IsPartOfProject Value="True"/>
         <ComponentName Value="Form1"/>
+        <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="Unit1"/>
       </Unit>
